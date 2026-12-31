@@ -1,8 +1,6 @@
 # Hi, I’m Frangky 👋
 
-Information Systems student at **BINUS University**, working toward becoming a product-minded software developer or associate product manager.
-
-I learn by building: full-stack web apps, small tools and the occasional bot.
+My vision is to keep growing in tech as technology itself grows. I enjoy learning, and I learn by building.
 
 ## 🌱 Currently learning
 
