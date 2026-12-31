@@ -46,3 +46,5 @@ A weather widget built to learn how to work with public APIs.
 ## 📫 Find me
 
 - GitHub: [@frnky-k](https://github.com/frnky-k)
+<!-- - Instagram: ![@frangkykusuma25] -->
+
